@@ -41,3 +41,7 @@ On startup, the bot registers the `/menu` and `/order` application commands. Reg
 - The order is posted only to the configured kitchen channel. The customer receives an ephemeral confirmation with the order number and total.
 
 The kitchen channel should be private and accessible only to the intended kitchen staff and the bot. The bot uses the channel ID you configure; it does not change Discord channel permissions.
+
+## Automated checks
+
+GitHub Actions runs on pushes and pull requests. It installs the bot dependencies, checks `bot.py` with Ruff, and compiles it on Python 3.10 and 3.12. These checks do not start the bot and do not require a Discord token.
